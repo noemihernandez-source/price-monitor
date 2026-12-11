@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T04:02:02.724206+00:00",
+  "generado": "2026-12-11T06:29:49.383712+00:00",
   "productos": [
     {
       "sku": "MX0200046022040",
@@ -457,12 +457,12 @@
           "diferencia": -11.18
         },
         "Mercado Libre": {
-          "precio": 361.89,
+          "precio": null,
           "unidades": 10,
-          "precio_por_unidad": 36.19,
-          "metodo": "json-ld",
+          "precio_por_unidad": null,
+          "metodo": "not-found",
           "por_debajo_de_amazon": false,
-          "diferencia": -1.87
+          "diferencia": null
         }
       }
     },
